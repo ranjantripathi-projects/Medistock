@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 (December 2026)
+
+Security update. No feature changes.
+
+- Updated `express` (4.22.3), `multer` (2.5.0), `nodemailer` (10.6.6) and the libraries they depend on to fix known security advisories.
+
 ## 1.0.0 (December 2026)
 
 First public release.
