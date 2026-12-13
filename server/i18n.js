@@ -1,0 +1,51 @@
+'use strict';
+// English and Hindi text for the public pages and the counter poster.
+const T = {
+  en: {
+    tagline: 'Licence, pharmacist and this week\'s stock, one scan away.',
+    findStore: 'Find a medical store', searchStores: 'Search by store name, district or PIN code', search: 'Search',
+    medicineSearch: 'Medicine search', searchMed: 'Medicine or salt name', login: 'Log in', start: 'Start free',
+    forOwners: 'For store owners', plans: 'Plans', help: 'Help', home: 'Home',
+    openNow: 'Open now', closed: 'Closed', opensAt: 'Opens at', hours: 'Opening hours',
+    licence: 'Drug licence', licenceNo: 'Licence number', holder: 'Licence holder', validUntil: 'Valid until', addressOnLicence: 'Address on the licence', form: 'Form',
+    verified: 'Licence checked', regChecked: 'Registration checked', notVerified: 'Not yet checked', checkedBy: 'Checked by',
+    pharmacist: 'Pharmacist', regNo: 'Registration no.', council: 'Pharmacy council',
+    weekStock: "This week's stock", medicine: 'Medicine', mrp: 'MRP', stock: 'Stock', inStock: 'In stock', fewLeft: 'Few left',
+    ptr: 'PTR', ptc: 'PTC', ptrNote: 'PTR is the rate the pharmacy buys at. PTC is the price the patient pays.',
+    call: 'Call', whatsapp: 'WhatsApp', directions: 'Directions', fingerprint: 'Fingerprint', updated: 'Updated', items: 'items',
+    pastWeeks: 'Past weeks', verify: 'Check this list', noStock: 'This store has not published its stock yet.',
+    notSold: 'Medicines are not sold online here. Visit or call the store.',
+    scanTo: 'Scan to see our licence, pharmacist and this week\'s stock', ourWebsite: 'Our store website',
+    disclaimer: 'This is a private service, not a government department. All store details are given by the store itself.',
+    unavailable: 'This store page is not available right now.', nothingFound: 'Nothing found. Try another spelling.',
+    availableAt: 'In stock at', stores: 'stores', storesNear: 'Stores', state: 'State', district: 'District', pin: 'PIN code',
+    hiddenExpired: 'Expired batches never show.', textSize: 'Text size', week: 'Week',
+    hashMatch: 'The fingerprint matches. This list has not been changed since it was published.',
+    hashNoMatch: 'The fingerprint does not match the stored list.',
+  },
+  hi: {
+    tagline: 'लाइसेंस, फ़ार्मासिस्ट और इस हफ़्ते का स्टॉक, एक स्कैन में।',
+    findStore: 'मेडिकल स्टोर खोजें', searchStores: 'दुकान का नाम, ज़िला या पिन कोड', search: 'खोजें',
+    medicineSearch: 'दवा खोजें', searchMed: 'दवा या साल्ट का नाम', login: 'लॉग इन', start: 'मुफ़्त शुरू करें',
+    forOwners: 'दुकान मालिकों के लिए', plans: 'प्लान', help: 'मदद', home: 'होम',
+    openNow: 'अभी खुला है', closed: 'बंद है', opensAt: 'खुलेगा', hours: 'दुकान का समय',
+    licence: 'ड्रग लाइसेंस', licenceNo: 'लाइसेंस नंबर', holder: 'लाइसेंस धारक', validUntil: 'मान्य तिथि', addressOnLicence: 'लाइसेंस पर पता', form: 'फ़ॉर्म',
+    verified: 'लाइसेंस जाँचा गया', regChecked: 'रजिस्ट्रेशन जाँचा गया', notVerified: 'अभी जाँच बाकी', checkedBy: 'जाँचकर्ता',
+    pharmacist: 'फ़ार्मासिस्ट', regNo: 'रजिस्ट्रेशन नंबर', council: 'फ़ार्मेसी काउंसिल',
+    weekStock: 'इस हफ़्ते का स्टॉक', medicine: 'दवा', mrp: 'एमआरपी', stock: 'स्टॉक', inStock: 'उपलब्ध', fewLeft: 'कुछ ही बचे',
+    ptr: 'पीटीआर', ptc: 'पीटीसी', ptrNote: 'पीटीआर वह दर है जिस पर फ़ार्मेसी ख़रीदती है। पीटीसी वह दाम है जो मरीज़ देता है।',
+    call: 'कॉल करें', whatsapp: 'व्हाट्सऐप', directions: 'रास्ता देखें', fingerprint: 'फ़िंगरप्रिंट', updated: 'अपडेट', items: 'दवाएँ',
+    pastWeeks: 'पिछले हफ़्ते', verify: 'सूची जाँचें', noStock: 'इस दुकान ने अभी स्टॉक नहीं डाला है।',
+    notSold: 'यहाँ दवा ऑनलाइन नहीं बिकती। दुकान पर आएँ या कॉल करें।',
+    scanTo: 'हमारा लाइसेंस, फ़ार्मासिस्ट और इस हफ़्ते का स्टॉक देखने के लिए स्कैन करें', ourWebsite: 'हमारी दुकान की वेबसाइट',
+    disclaimer: 'यह एक निजी सेवा है, कोई सरकारी विभाग नहीं। दुकान की सारी जानकारी दुकान ने ख़ुद दी है।',
+    unavailable: 'यह पेज अभी उपलब्ध नहीं है।', nothingFound: 'कुछ नहीं मिला। दूसरी स्पेलिंग आज़माएँ।',
+    availableAt: 'उपलब्ध', stores: 'दुकानों पर', storesNear: 'दुकानें', state: 'राज्य', district: 'ज़िला', pin: 'पिन कोड',
+    hiddenExpired: 'एक्सपायर्ड बैच कभी नहीं दिखते।', textSize: 'अक्षर का आकार', week: 'हफ़्ता',
+    hashMatch: 'फ़िंगरप्रिंट मेल खाता है। प्रकाशन के बाद यह सूची नहीं बदली गई।',
+    hashNoMatch: 'फ़िंगरप्रिंट मेल नहीं खाता।',
+  },
+};
+const DAYS = { en: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], hi: ['सोमवार', 'मंगलवार', 'बुधवार', 'गुरुवार', 'शुक्रवार', 'शनिवार', 'रविवार'] };
+const t = (lang, k) => (T[lang] && T[lang][k]) || T.en[k] || k;
+module.exports = { t, DAYS, LANGS: ['en', 'hi'] };

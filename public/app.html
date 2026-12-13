@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediStock</title>
+<link rel="icon" href="/img/logo.svg">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="app">
+  <aside id="side" aria-label="Main menu">
+    <a class="brand" href="#home"><img src="/img/logo.svg" alt="" width="30" height="30"><span>MediStock<small id="storeName"></small></span></a>
+    <nav class="snav" id="nav"></nav>
+    <div class="side-foot">
+      <div class="row"><span class="ts" role="group" aria-label="Text size"><button data-fs="-1" aria-label="Smaller text">A−</button><button data-fs="0" aria-label="Normal text">A</button><button data-fs="1" aria-label="Bigger text">A+</button></span>
+      <button class="btn sm" id="themeBtn" type="button">Dark</button><button class="btn sm" id="langBtn" type="button">हिन्दी</button></div>
+      <span id="who"></span>
+      <button class="btn sm" id="logout" type="button">Log out</button>
+    </div>
+  </aside>
+  <div id="main" tabindex="-1">
+    <header id="top"><button class="ib" id="menuBtn" type="button" aria-label="Menu" hidden>☰</button><h1 id="title">MediStock</h1><select id="storeSel" aria-label="Store" hidden></select></header>
+    <div id="banner"></div>
+    <div id="view"></div>
+  </div>
+  <nav id="tabs" aria-label="Quick menu"></nav>
+</div>
+<div id="modal" hidden><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mtitle"></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/js/app/core.js" defer></script>
+<script src="/js/app/sales.js" defer></script>
+<script src="/js/app/stock.js" defer></script>
+<script src="/js/app/settings.js" defer></script>
+<script src="/js/app/admin.js" defer></script>
+<script src="/js/app/start.js" defer></script>
+</body>
+</html>

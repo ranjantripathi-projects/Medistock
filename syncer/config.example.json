@@ -1,0 +1,7 @@
+{
+  "server": "https://your-medistock-address",
+  "token": "ms_paste_your_key_here",
+  "file": "C:\\Marg\\Export\\stock.xlsx",
+  "publish": false,
+  "every": 5
+}
